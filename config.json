@@ -1,0 +1,17 @@
+{
+    "favoritos": [
+        "BTC-USD",
+        "DEXE-USD"
+    ],
+    "temporalidad": "1h",
+    "periodo": "30d",
+    "tema": "oscuro",
+    "mostrar_medias": true,
+    "mostrar_volumen": false,
+    "alertas_sonido": true,
+    "niveles_fibonacci": true,
+    "alertas_activas": true,
+    "backtesting_periodo": "30d",
+    "telegram_token": "8996930453:AAHIbsYQAkTRj3BXWzj2RoNjIUCSuA3ZKT0",
+    "telegram_chat_id": "1327366732"
+}
